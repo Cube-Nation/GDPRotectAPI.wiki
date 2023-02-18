@@ -1,5 +1,3 @@
-This page is meant to be read by server owners and plugin developers/maintainers. If you are not belonging to either one of them, the following information might not be of interest for you.
-
 # Why Auditing?
 
 A GDPR audit is something that every company/business need to go through, and will determine whether you're truly compliant with GDPR or not. Performing regular internal self-assessments is always recommended and should ensure that you meet all your GDPR requirements if an external GDPR audit is necessary.
