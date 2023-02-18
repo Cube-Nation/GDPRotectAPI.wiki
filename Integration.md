@@ -1,4 +1,6 @@
-## Integrate your plugin into GDPRotect
+This page is meant to be read by server owners and plugin developers/maintainers. If you are not belonging to either one of them, none of this might be of interest for you.
+
+# Integrate your plugin into GDPRotect
 
 Integration of your plugin into GDPRotect is very easy as we provide an abstract class you can extend from. In there you apply all your GDP measures at different stages:
 
@@ -11,7 +13,7 @@ Your integration also shall return
 * all data that are currently known to your plugin per player
 
 
-## Actual Integration
+# Actual Integration
 
 Place a new file (like YourPluginIntegration.java) with the following content:
 
@@ -46,7 +48,7 @@ Place a new file (like YourPluginIntegration.java) with the following content:
         }
     }
 
-## Register Integration Class
+# Register Integration Class
 
 To make your integration work it has to be made known to the GDPRotect plugin. Do this on plugin initialization like so:
 
@@ -57,12 +59,11 @@ To make your integration work it has to be made known to the GDPRotect plugin. D
         }
     }
 
-
-## Use Audit Features
+# Use Audit Features
 
 The class GDPIntegration also provides an accessor method to the GDPRotect Audit Logger. Use this to log all relevant actions (deletions) of data for auditing of your data.
 
     this.getAuditLogger().logMessage("your important audit log message");
 
 
-Read more on audit logging here.
+Read more on [audit logging](https://github.com/Cube-Nation/GDPRotectAPI/wiki/Auditing) here.
