@@ -13,37 +13,35 @@ Your integration also shall return
 
 ## 1. Integrate via class GDPIntegration
 
-`
+    import de.cubenation.gdpr.api.GDPIntegration;
 
-import de.cubenation.gdpr.api.GDPIntegration;
+    public class YourPluginIntegration extends GDPIntegration {
 
-public class YourPluginIntegration extends GDPIntegration {
+        @Override
+        public boolean isEnabled() {
+            return true;
+        }
 
-    @Override
-    public boolean isEnabled() {
-        return true;
+        @Override
+        public void enable() {
+            // do things when the server is loading and enables this integration 
+            // (based on the result of the isEnabled() method
+        } 
+
+        @Override
+        public void deletePlayerData(AuditEvent auditEvent, UUID issuer, UUID subject) {
+            // delete player data on request
+        }
+
+        @Override
+        public String[] describe() {
+            return new String[0]{
+                "A description of what data is processed/stored, for how long these data are saved ",
+                "and some words on the auto-deletion policy.",
+                "Just tell them basically everything that might be relevant.
+            };
+        }
     }
-
-    @Override
-    public void enable() {
-        // do things when the server is loading and enables this integration 
-        // (based on the result of the isEnabled() method
-    } 
-
-    @Override
-    public void deletePlayerData(AuditEvent auditEvent, UUID issuer, UUID subject) {
-        // delete player data on request
-    }
-
-    @Override
-    public String[] describe() {
-        return new String[0]{
-            "A description of what data is processed/stored, for how long these data are saved ",
-            "and some words on the auto-deletion policy.",
-            "Just tell them basically everything that might be relevant.
-        };
-    }
-`
 
 ## 2. Register your Integration class
 
