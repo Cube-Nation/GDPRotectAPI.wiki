@@ -11,7 +11,7 @@ Your integration also shall return
 * all data that are currently known to your plugin per player
 
 
-## 1. Integrate via class GDPIntegration
+## Actual Integration
 
 Place a new file (like YourPluginIntegration.java) with the following content:
 
@@ -46,7 +46,7 @@ Place a new file (like YourPluginIntegration.java) with the following content:
         }
     }
 
-## 2. Register your Integration class
+## Register Integration Class
 
 To make your integration work it has to be made known to the GDPRotect plugin. Do this on plugin initialization like so:
 
@@ -58,7 +58,7 @@ To make your integration work it has to be made known to the GDPRotect plugin. D
     }
 
 
-## 3. Use Audit Features
+## Use Audit Features
 
 The class GDPIntegration also provides an accessor method to the GDPRotect Audit Logger. Use this to log all relevant actions (deletions) of data for auditing of your data.
 
