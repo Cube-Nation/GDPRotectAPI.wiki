@@ -1,4 +1,4 @@
-# Integrate your plugin into GDPRotect
+## Integrate your plugin into GDPRotect
 
 Integration of your plugin into GDPRotect is very easy as we provide an abstract class you can extend from. In there you apply all your GDP measures at different stages:
 
