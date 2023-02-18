@@ -13,6 +13,9 @@ Your integration also shall return
 
 ## 1. Integrate via class GDPIntegration
 
+Place a new file (like YourPluginIntegration.java) with the following content:
+
+
     import de.cubenation.gdpr.api.GDPIntegration;
 
     public class YourPluginIntegration extends GDPIntegration {
@@ -47,9 +50,6 @@ Your integration also shall return
 
 To make your integration work it has to be made known to the GDPRotect plugin. Do this on plugin initialization like so:
 
-`
-
-
     public void onEnable() {
         JavaPlugin plugin = (JavaPlugin) Bukkit.getServer().getPluginManager().getPlugin("GDPRotect");
         if (plugin != null) {
@@ -57,14 +57,12 @@ To make your integration work it has to be made known to the GDPRotect plugin. D
         }
     }
 
-`
 
 ## 3. Use Audit Features
 
 The class GDPIntegration also provides an accessor method to the GDPRotect Audit Logger. Use this to log all relevant actions (deletions) of data for auditing of your data.
 
-`
     this.getAuditLogger().logMessage("your important audit log message");
-`
+
 
 Read more on audit logging here.
